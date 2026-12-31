@@ -2,9 +2,9 @@
 
 ![冥镰 REAPER](images/cover.png)
 
-**冥镰 REAPER v1.0.6** 是为华硕 ROG 魔盒 GS7 标准版制作的家庭网络分流插件。路由器独立运行，手机、电脑和电视接入主网络后即可按规则分流。
+**冥镰 REAPER v1.0.7** 是为华硕 ROG 魔盒 GS7 标准版制作的家庭网络分流插件。路由器独立运行，手机、电脑和电视接入主网络后即可按规则分流。
 
-**[下载安装包 · 约 27 MiB](https://github.com/mxd610764388-ctrl/asus-gs7-reaper/releases/download/v1.0.6/flowlan_1.0.6.tar.gz)**　[版本说明](https://github.com/mxd610764388-ctrl/asus-gs7-reaper/releases/tag/v1.0.6)　[反馈问题](https://github.com/mxd610764388-ctrl/asus-gs7-reaper/issues)
+**[下载安装包 · 约 27 MiB](https://github.com/mxd610764388-ctrl/asus-gs7-reaper/releases/download/v1.0.7/flowlan_1.0.7.tar.gz)**　[版本说明](https://github.com/mxd610764388-ctrl/asus-gs7-reaper/releases/tag/v1.0.7)　[反馈问题](https://github.com/mxd610764388-ctrl/asus-gs7-reaper/issues)
 
 > 社区测试版，非华硕官方产品。请使用自己的订阅。插件不提供账号、节点或代理服务。
 
@@ -14,7 +14,7 @@
 
 ## 安装
 
-1. 下载 **`flowlan_1.0.6.tar.gz`**。保留文件名和压缩格式，在华硕后台「软件中心 → 离线安装」中上传。GitHub 自动生成的仓库压缩包无法安装。
+1. 下载 **`flowlan_1.0.7.tar.gz`**。保留文件名和压缩格式，在华硕后台「软件中心 → 离线安装」中上传。GitHub 自动生成的仓库压缩包无法安装。
 2. 在「已安装」点击「冥镰」，使用当前华硕后台会话进入网络概览。首次如遇证书提示，请先按下方说明核对指纹。
 3. 在「订阅」导入自己的 Clash / Mihomo YAML 或兼容的 HTTPS 订阅，回到「概览」开启规则分流。首次安装默认关闭接管。
 
@@ -50,10 +50,10 @@
 
 已完成离线安装、规则解析、浏览器和本地内核联调测试。当前版本尚未完成不同固件的实机验收。截图使用演示数据。
 
-`flowlan_1.0.6.tar.gz` 的 SHA-256
+`flowlan_1.0.7.tar.gz` 的 SHA-256
 
 ```text
-8507a694fe82d53c5cbb78ed35eed532085c676aad169f9fc26bf8bae42f5976
+e090a49f802b3ec7823963b327e56ffede08a4004c6c376b54e202e793d1bddc
 ```
 
 ### 组件与致谢
